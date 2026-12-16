@@ -72,6 +72,7 @@ export const SURVEY_QUESTIONS = [
       "自信はあまりないけどなんとかなりそう",
       "自信はまったくないけどがんばります",
       "3回じゃ全然足りませんでした",
+      "まだ3回受講していない",
     ],
   },
   {
@@ -79,14 +80,6 @@ export const SURVEY_QUESTIONS = [
     question: "3回のレッスン以外でもっと学びたかった内容はありましたか",
     type: "textarea" as const,
     required: false,
-  },
-  {
-    key: "wantsMoreLessons" as const,
-    question: "デビュー後のレッスンを希望しますか？",
-    note: "こちらの選択により、レッスンが確定するわけではございません",
-    type: "choice" as const,
-    required: true,
-    options: ["はい", "いいえ", "検討中"],
   },
   {
     key: "improvements" as const,
@@ -123,7 +116,6 @@ export type SurveyAnswers = {
   joinStatus: string;
   lessonSufficiency: string;
   moreToLearn: string;
-  wantsMoreLessons: string;
   improvements: string;
   message: string;
   contactPreference: string;

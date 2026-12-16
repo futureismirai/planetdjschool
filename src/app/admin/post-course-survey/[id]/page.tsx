@@ -28,7 +28,6 @@ export default async function SurveyResponseDetailPage({
     joinStatus: response.joinStatus,
     lessonSufficiency: response.lessonSufficiency,
     moreToLearn: response.moreToLearn ?? "",
-    wantsMoreLessons: response.wantsMoreLessons,
     improvements: response.improvements ?? "",
     message: response.message ?? "",
     contactPreference: response.contactPreference ?? "",

@@ -231,7 +231,8 @@ model SurveyResponse {
   joinStatus         String
   lessonSufficiency  String
   moreToLearn        String?
-  wantsMoreLessons   String
+  /// 旧アンケートの質問「デビュー後のレッスンを希望しますか？」(廃止済み。過去の回答データ保持のため列は残す)
+  wantsMoreLessons   String?
   improvements       String?
   message            String?
   /// "Instagramを教える" | "引き続きメールでの連絡を希望する"

@@ -14,7 +14,6 @@ const EMPTY_ANSWERS: SurveyAnswers = {
   joinStatus: "",
   lessonSufficiency: "",
   moreToLearn: "",
-  wantsMoreLessons: "",
   improvements: "",
   message: "",
   contactPreference: "",
@@ -111,7 +110,7 @@ export function EventResponseForm({ token }: { token: string }) {
       <section className={styles.bookSection}>
         <p className={`${styles.monoLabel} ${styles.bookSectionHead}`}>受講後アンケート</p>
         <p className={styles.planNote} style={{ marginBottom: 24 }}>
-          Planet DJ Schoolで3回のレッスンを受講した方へのアンケートです。今後の運営のためにぜひご協力をお願いします。
+          Planet DJ Schoolで3回のレッスンを受講した方、または受講する予定の方へのアンケートです。今後の運営のためにぜひご協力をお願いします。
         </p>
 
         <div className={styles.qList}>

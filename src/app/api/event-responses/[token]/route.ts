@@ -93,7 +93,6 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
         joinStatus: parsedAnswers.joinStatus,
         lessonSufficiency: parsedAnswers.lessonSufficiency,
         moreToLearn: parsedAnswers.moreToLearn || null,
-        wantsMoreLessons: parsedAnswers.wantsMoreLessons,
         improvements: parsedAnswers.improvements || null,
         message: parsedAnswers.message || null,
         contactPreference: parsedAnswers.contactPreference || null,

@@ -249,6 +249,9 @@ const CREATE_TABLES_SQL = [
   `ALTER TABLE "TrialSession" ADD COLUMN IF NOT EXISTS "studioCancelReminderSentAt" TIMESTAMP(3)`,
   // 個別レッスンにも、講師向けの登録時通知・前日リマインドを追加する
   `ALTER TABLE "IndividualLesson" ADD COLUMN IF NOT EXISTS "instructorReminderSentAt" TIMESTAMP(3)`,
+  // 受講後アンケートから「デビュー後のレッスンを希望しますか？」の質問を廃止したため、
+  // 新規回答では値を保存しなくなる(過去の回答データ保持のため列自体は残す)
+  `ALTER TABLE "SurveyResponse" ALTER COLUMN "wantsMoreLessons" DROP NOT NULL`,
 ];
 
 function isAuthorized(request: NextRequest): boolean {
